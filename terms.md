@@ -58,4 +58,4 @@ These Terms shall be governed by and construed in accordance with the laws of th
 ## Contact
 
 If you have any questions about these Terms, please contact us at:
-- GitHub: [github.com/shivamvpatel/Anvil](https://github.com/shivamvpatel/Anvil)
+- GitHub: [github.com/theSPlab/Anvil](https://github.com/theSPlab/Anvil)

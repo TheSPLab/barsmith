@@ -41,4 +41,4 @@ We may update this Privacy Policy from time to time. Any changes will be reflect
 ## Contact
 
 If you have any questions about this Privacy Policy, please contact us at:
-- GitHub: [github.com/shivamvpatel/Anvil](https://github.com/shivamvpatel/Anvil)
+- GitHub: [github.com/theSPlab/Anvil](https://github.com/theSPlab/Anvil)
