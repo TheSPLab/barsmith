@@ -16,12 +16,12 @@ The App stores the following information, which you enter yourself:
 - **Workouts:** the workouts you log, including exercises, sets, weights, reps, timed sets, RPE, warm-up flags, notes, start and end times, and durations.
 - **Templates and exercises:** workout templates and plans you add or create, custom exercises, and your equipment list.
 - **Body weight entries:** body weight entries you add on the Progress screen, plus an entry the App records when you change your weight in your profile.
-- **Preferences:** settings such as your weekly workout goal, training goal, weight unit, default rest time, rest time remembered per exercise, plate calculator settings, and whether you have finished onboarding. The App also keeps a copy of the name you enter during setup in this preferences storage.
+- **Preferences:** settings such as your weekly workout goal, training goal, weight unit, default rest time, rest time remembered per exercise, plate calculator settings, and whether you have finished onboarding.
 
 ## How and Where It Is Stored
 
 - Workout, profile, template, exercise, and body weight data is saved on your iPhone using Apple's Core Data framework, inside the App's private storage.
-- Preferences are saved on your iPhone using Apple's standard app preferences storage (UserDefaults). This includes the copy of the name you entered during setup. The App does not currently read that copy, and changing your name later in Edit Profile does not update or remove it. It is removed when you delete the App.
+- Preferences are saved on your iPhone using Apple's standard app preferences storage (UserDefaults).
 - The App does not use iCloud or CloudKit sync. Your data is not copied to any server by the App.
 - If you back up your iPhone with iCloud Backup or to a computer, Apple's device backup may include the App's data. Those backups are controlled by you and governed by Apple's terms, not by us.
 
@@ -70,7 +70,7 @@ You can delete data in the App:
 - **A workout in progress:** discard it from the active workout screen.
 - **A template:** open it on the Templates tab and choose Delete Template from the menu.
 - **A custom exercise:** open it on the Exercises tab and choose Delete Exercise from the menu. Your workout history keeps the sets you logged with it.
-- **Profile details:** change them in Settings, under Edit Profile. This does not change the copy of your setup name kept in preferences storage (see How and Where It Is Stored); deleting the App removes it.
+- **Profile details:** change them in Settings, under Edit Profile.
 
 The App does not currently offer a single "delete all data" option, and individual body weight entries cannot currently be deleted. To remove all of the App's data, including body weight entries and preferences, delete Barsmith from your iPhone, and from your Apple Watch if installed. This removes the App's data from those devices. Copies inside any device backups you made remain until those backups are deleted.
 

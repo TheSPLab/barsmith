@@ -53,7 +53,7 @@ We may modify these Terms at any time. Continued use of the App after changes co
 
 ## Governing Law
 
-These Terms shall be governed by and construed in accordance with the laws of the United States, without regard to conflict of law provisions.
+These Terms shall be governed by and construed in accordance with the laws of the State of California, United States, without regard to its conflict of law provisions.
 
 ## Contact
 

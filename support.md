@@ -29,7 +29,7 @@ CSV files open in Numbers, Excel, or Google Sheets.
 - **A workout in progress:** discard it from the active workout screen.
 - **A template:** open it on the Templates tab and choose Delete Template from the menu.
 - **A custom exercise:** open it on the Exercises tab and choose Delete Exercise from the menu. Workouts you logged with it are kept.
-- **Profile details:** change them in Settings, under Edit Profile. The name you entered during setup is also kept in the App's preferences storage, and Edit Profile does not change that copy. Deleting the App removes it.
+- **Profile details:** change them in Settings, under Edit Profile.
 
 The App does not currently have a single "delete all data" option, and individual body weight entries cannot currently be deleted. To remove everything, delete Barsmith from your iPhone, and from your Apple Watch if installed. Your data is not stored anywhere else by the App, so this cannot be undone unless you have a device backup.
 
