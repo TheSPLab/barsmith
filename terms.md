@@ -1,25 +1,25 @@
 # Terms of Service
 
-**Last Updated: December 22, 2025**
+**Last Updated: November 22, 2026**
 
 ## Agreement to Terms
 
-By downloading, installing, or using Anvil ("the App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not use the App.
+By downloading, installing, or using Barsmith ("the App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not use the App.
 
 ## Description of Service
 
-Anvil is a workout tracking application that allows users to log exercises, sets, reps, and track personal records. The App is provided for personal, non-commercial use.
+Barsmith is a workout tracking application for iPhone and Apple Watch that allows users to log exercises, sets, reps, and track personal records. The App is free, does not require an account, and stores your data on your own devices. The App is provided for personal, non-commercial use.
 
 ## User Responsibilities
 
-By using Anvil, you agree to:
+By using Barsmith, you agree to:
 - Use the App only for its intended purpose of tracking workouts
 - Not attempt to reverse engineer, modify, or create derivative works of the App
 - Not use the App for any illegal or unauthorized purpose
 
 ## Health Disclaimer
 
-**Anvil is not a medical device and is not intended to diagnose, treat, cure, or prevent any disease or health condition.**
+**Barsmith is not a medical device and is not intended to diagnose, treat, cure, or prevent any disease or health condition.**
 
 - Always consult with a qualified healthcare provider before starting any exercise program
 - The App does not provide medical advice
@@ -36,12 +36,12 @@ To the maximum extent permitted by law:
 
 - The App is provided "AS IS" without warranties of any kind
 - We are not liable for any injuries, damages, or losses resulting from your use of the App
-- We are not responsible for data loss due to device failure, app deletion, or other causes
+- We are not responsible for data loss due to device failure, app deletion, or other causes. Your data is stored only on your devices and we keep no copy of it, so we cannot restore it
 - Our total liability shall not exceed the amount you paid for the App
 
 ## Data and Privacy
 
-Your use of the App is also governed by our [Privacy Policy](privacy), which explains how we handle your data.
+Your use of the App is also governed by our [Privacy Policy](privacy), which explains how your data is handled.
 
 ## Termination
 
@@ -57,5 +57,5 @@ These Terms shall be governed by and construed in accordance with the laws of th
 
 ## Contact
 
-If you have any questions about these Terms, please contact us at:
-- GitHub: [github.com/theSPlab/Anvil](https://github.com/theSPlab/Anvil)
+If you have any questions about these Terms, please open an issue at:
+- [github.com/TheSPLab/barsmith/issues](https://github.com/TheSPLab/barsmith/issues)
