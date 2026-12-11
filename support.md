@@ -1,10 +1,10 @@
 # Support
 
-**Last Updated: November 22, 2026**
+**Last Updated: December 11, 2026**
 
 ## About Barsmith
 
-Barsmith is a free workout tracker for iPhone, with a companion Apple Watch app. You can log workouts set by set, run a rest timer, build templates or start from a ready-made plan, and follow your progress and personal records. There is no account and no sign-in. Your data is stored on your own devices. See the [Privacy Policy](privacy) for details.
+Barsmith is a free workout tracker for iPhone, with a companion Apple Watch app. You can log workouts set by set, run a rest timer, build templates or start from a ready-made plan, and follow your progress and personal records. There is no account or sign-in. Saved workout records stay on your devices. Log with text supports on-device shorthand and an optional Claude draft on configured installations. See the [Privacy Policy](privacy) for details.
 
 ## Getting Help
 
@@ -18,7 +18,7 @@ Please include your iPhone model, iOS version, and the steps that led to the pro
 
 1. On the Home tab, tap the gear icon to open Settings.
 2. Under Data, tap Export Data.
-3. Choose what to export: Workout History, Weekly Summary, or Body Weight. For workout history, also choose a date range.
+3. Choose Workout History, Weekly Summary, or Body Weight and select a date range.
 4. Tap Export & Share, then pick where to send the CSV file (for example Mail, Messages, or Files).
 
 CSV files open in Numbers, Excel, or Google Sheets.
@@ -30,8 +30,9 @@ CSV files open in Numbers, Excel, or Google Sheets.
 - **A template:** open it on the Templates tab and choose Delete Template from the menu.
 - **A custom exercise:** open it on the Exercises tab and choose Delete Exercise from the menu. Workouts you logged with it are kept.
 - **Profile details:** change them in Settings, under Edit Profile.
+- **A body weight entry:** open Progress, tap Weigh-ins, and select an entry to edit it or tap Delete Weigh-in.
 
-The App does not currently have a single "delete all data" option, and individual body weight entries cannot currently be deleted. To remove everything, delete Barsmith from your iPhone, and from your Apple Watch if installed. Your data is not stored anywhere else by the App, so this cannot be undone unless you have a device backup.
+To remove all local data and preferences, delete Barsmith from your iPhone and Apple Watch. See the [Privacy Policy](privacy) for details about backups and optional Claude drafts.
 
 ## Apple Watch
 

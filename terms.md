@@ -36,7 +36,7 @@ To the maximum extent permitted by law:
 
 - The App is provided "AS IS" without warranties of any kind
 - We are not liable for any injuries, damages, or losses resulting from your use of the App
-- We are not responsible for data loss due to device failure, app deletion, or other causes. Your data is stored only on your devices and we keep no copy of it, so we cannot restore it
+- We are not responsible for data loss due to device failure, app deletion, or other causes. Your saved workout records are stored on your devices. We cannot restore those records
 - Our total liability shall not exceed the amount you paid for the App
 
 ## Data and Privacy

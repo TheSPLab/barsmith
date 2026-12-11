@@ -1,12 +1,12 @@
 # Privacy Policy
 
-**Last Updated: November 22, 2026**
+**Last Updated: December 11, 2026**
 
 ## Overview
 
 Barsmith ("the App") is a workout tracker for iPhone and Apple Watch. This Privacy Policy explains what information the App handles, where it is kept, and how you can delete it.
 
-The short version: everything you enter stays on your own devices unless you choose to export or share it. The App has no account, no sign-in, and no servers. The App never sends the data you enter in it to us (the developer).
+Workout logging and shorthand text entry run on your devices. The App has no account or sign-in. You can choose to export or share your data. If Claude is available in Log with text, you can also choose to send a description for a draft.
 
 ## What the App Stores
 
@@ -14,6 +14,7 @@ The App stores the following information, which you enter yourself:
 
 - **Profile:** the name, age, height, body weight, training goal, and preferred weight unit (lbs or kg) you enter during setup or in Settings. Your body weight is also used on your device to estimate the load of body-weight exercises.
 - **Workouts:** the workouts you log, including exercises, sets, weights, reps, timed sets, RPE, warm-up flags, notes, start and end times, and durations.
+- **Text drafts:** workout descriptions, replies to clarification questions, and proposed sets you have not saved yet.
 - **Templates and exercises:** workout templates and plans you add or create, custom exercises, and your equipment list.
 - **Body weight entries:** body weight entries you add on the Progress screen, plus an entry the App records when you change your weight in your profile.
 - **Preferences:** settings such as your weekly workout goal, training goal, weight unit, default rest time, rest time remembered per exercise, plate calculator settings, and whether you have finished onboarding.
@@ -22,12 +23,18 @@ The App stores the following information, which you enter yourself:
 
 - Workout, profile, template, exercise, and body weight data is saved on your iPhone using Apple's Core Data framework, inside the App's private storage.
 - Preferences are saved on your iPhone using Apple's standard app preferences storage (UserDefaults).
-- The App does not use iCloud or CloudKit sync. Your data is not copied to any server by the App.
+- The App does not use iCloud or CloudKit sync.
 - If you back up your iPhone with iCloud Backup or to a computer, Apple's device backup may include the App's data. Those backups are controlled by you and governed by Apple's terms, not by us.
 
 ## How the Data Is Used
 
-Your data is used only on your devices, to provide the App's features: logging workouts, showing history, progress charts, personal records and statistics, suggesting weights and rest times, running the rest timer, and filling in templates. It is not used for advertising, profiling, or any other purpose.
+The App uses your local data to log workouts, show history, charts and records, suggest weights and rest times, run the rest timer, and fill in templates.
+
+## Optional Claude Drafts
+
+Log with text supports on-device shorthand. On an installation configured for Claude, turning on the Claude option and pressing **Send to Claude** sends the workout description you typed to the configured capture service. The service forwards the text to Anthropic's Claude to create a draft of your sets. When you send a clarification reply, the request includes the original description and earlier replies. The App does not attach your profile, workout history, or other saved records to the request.
+
+You can review and edit the draft before saving it to your workout. To stop sending text, turn off the Claude option and use shorthand. Avoid including personal information in the text you send. See [Anthropic's commercial API data retention information](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data) for how Anthropic handles submissions.
 
 ## iPhone and Apple Watch
 
@@ -39,7 +46,7 @@ If you allow notifications, the App schedules local notifications on your iPhone
 
 ## Exporting and Sharing
 
-The App only sends data off your device when you choose to:
+The App lets you export or share these files:
 
 - **CSV export:** in Settings, under Export Data, you can export your workout history, a weekly summary, or your body weight entries as a CSV file. The App writes the file to its temporary folder on your iPhone and opens the iOS share sheet. You decide where it goes (for example Mail, Messages, Files, or another app), and from then on it is handled by the app or person you shared it with.
 - **Share cards:** you can share an image of a personal record or a weekly summary through the iOS share sheet. The image contains only what is shown on the card.
@@ -49,12 +56,11 @@ The App only sends data off your device when you choose to:
 The App's code contains none of the following:
 
 - No account or sign-in
-- No collection of data by us, and no servers operated by us
 - No analytics, tracking, or advertising tools, and no advertising identifier
 - No crash reporting tools or other third-party SDKs
 - No location access
 - No Apple Health (HealthKit) access
-- No sale or sharing of your data with third parties
+- No sale of your data
 
 ## Information Apple May Provide
 
@@ -62,7 +68,7 @@ When Barsmith is distributed through Apple's App Store, Apple may provide us wit
 
 ## Retention and Deletion
 
-Your data stays on your devices until you delete it. Because the App never sends the data you enter in it to us, there is nothing for us to delete on our side, and we cannot recover your data if it is lost.
+Saved workout and profile records stay on your devices until you delete them. We cannot recover your local records if they are lost. Deleting a draft or the App removes the local copy. Text already sent to Claude follows the applicable provider retention terms described above.
 
 You can delete data in the App:
 
@@ -71,12 +77,13 @@ You can delete data in the App:
 - **A template:** open it on the Templates tab and choose Delete Template from the menu.
 - **A custom exercise:** open it on the Exercises tab and choose Delete Exercise from the menu. Your workout history keeps the sets you logged with it.
 - **Profile details:** change them in Settings, under Edit Profile.
+- **A body weight entry:** open Progress, tap Weigh-ins, choose an entry, and tap Delete Weigh-in.
 
-The App does not currently offer a single "delete all data" option, and individual body weight entries cannot currently be deleted. To remove all of the App's data, including body weight entries and preferences, delete Barsmith from your iPhone, and from your Apple Watch if installed. This removes the App's data from those devices. Copies inside any device backups you made remain until those backups are deleted.
+To remove all local data and preferences, delete Barsmith from your iPhone and Apple Watch. Copies inside any device backups remain until those backups are deleted.
 
 ## Children's Privacy
 
-Barsmith does not knowingly collect any information from children under 13 years of age. The App does not send any information to us from anyone, including children; see Information Apple May Provide for the information Apple may share.
+Barsmith does not knowingly collect information from children under 13 years of age.
 
 ## Changes to This Policy
 
