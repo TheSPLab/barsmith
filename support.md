@@ -6,6 +6,24 @@
 
 Barsmith is a free workout tracker for iPhone, with a companion Apple Watch app. You can log workouts set by set, run a rest timer, build templates or start from a ready-made plan, and follow your progress and personal records. There is no account or sign-in. Saved workout records stay on your devices. Log with text supports on-device shorthand and an optional Claude draft on configured installations. See the [Privacy Policy](privacy) for details.
 
+## Build a workout
+
+On Home or Templates, choose **Build a workout**. Start from one of eight plans or, on a configured installation, describe one session and tap **Send to Claude for a draft**. Edit the targets and move exercises with Edit. A superset moves together. Save as a template, or save and start when there is no unfinished workout.
+
+When waiting for a generated workout, tap **Stop** to return to your request. Changes save on your iPhone as you work and when the app becomes inactive. Check for the saved indicator beneath the workout name. Use the stepper to change sets and tap the target to change reps or seconds. To leave an unfinished workout plan, tap **Cancel** and **Keep draft for later**. Open **Build a workout** from Home or Templates and select the draft under **Resume a draft**. Saving turns it into a template. To remove it without saving a template, reopen it and choose **Cancel** and **Discard draft**.
+
+## Training review
+
+Open Progress and tap Training review to compare the last seven days with the previous seven. Warm-ups and unfinished workouts are excluded. On a configured installation, enter a question and review the full message before sending it to Claude. You can cancel and keep using the local summary. After a reply, choose **Build a workout from this suggestion**. Edit the request, add any equipment or time limits and choose whether to send it for a separate workout draft. You can also choose a starter workout offline.
+
+## Nutrition
+
+On Home, open **Nutrition**. Add a meal by hand or enter shorthand such as `Rice bowl 420 kcal 30p 48c 12f`. Check your portion and the calorie, protein, carbohydrate and fat values before logging. Select a label photo to read values or look up a barcode in your own saved meals. Set optional goals under Daily targets.
+
+## Apple Health
+
+Open Settings and choose Apple Health. Refresh the summary to view available data. Export Completed Workouts separately to copy eligible sessions to Health. Export skips previously exported workouts and sessions with no duration. Later edits and deletions stay in Barsmith.
+
 ## Getting Help
 
 To report a problem, ask a question, or suggest a feature, open an issue at:

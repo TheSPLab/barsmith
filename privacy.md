@@ -30,15 +30,29 @@ The App stores the following information, which you enter yourself:
 
 The App uses your local data to log workouts, show history, charts and records, suggest weights and rest times, run the rest timer, and fill in templates.
 
-## Optional Claude Drafts
+## Optional Claude Features
 
 Log with text supports on-device shorthand. On an installation configured for Claude, turning on the Claude option and pressing **Send to Claude** sends the workout description you typed to the configured capture service. The service forwards the text to Anthropic's Claude to create a draft of your sets. When you send a clarification reply, the request includes the original description and earlier replies. The App does not attach your profile, workout history, or other saved records to the request.
 
 You can review and edit the draft before saving it to your workout. To stop sending text, turn off the Claude option and use shorthand. Avoid including personal information in the text you send. See [Anthropic's commercial API data retention information](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data) for how Anthropic handles submissions.
 
+**Build a workout** offers offline starter workouts. If you tap **Send to Claude for a draft**, the service sends your request and the available built-in exercise names to Anthropic. If you open the builder from Training review, the editable request contains the coach’s suggestion, which may mention your training results. Opening the builder sends nothing. Remove any details you do not want to share before submitting. The app does not attach saved workouts, meals or Apple Health records. Review the proposed targets before saving.
+
+**Training review** calculates a summary on your phone. If you choose **Review before sending**, you can see the entire request. Only **Send to Claude** submits the summary and your question through the configured service to Anthropic. The summary includes session and working-set counts for two seven-day periods, recent working sets by primary muscle group and selected built-in exercise names with session bests. Custom movements contribute to totals without their names. The app does not attach notes, your profile, meal entries or Apple Health records. The response is displayed without changing your workout log.
+
+The workout builder automatically saves the template name, request (including any coach suggestion), exercises and targets in a protected file on your iPhone. Reopening a draft does not send it. Save the template or choose **Discard draft** to remove the draft. Stopping a request cannot recall text already submitted.
+
+## Nutrition
+
+Meals, dates, daily targets, saved foods and associated barcodes are stored in a private file on your iPhone. When you select a label photo, the app reads the text and barcode on your device. It does not keep a copy of the photo or send it to a server. Swipe to delete a diary entry or saved meal separately.
+
+## Apple Health
+
+In Settings, you can request permission to view steps, active energy, sleep, heart rate and weight. Barsmith shows the summary on screen without saving it to your profile. A separate export asks permission to write the start and end times of eligible completed strength workouts to Apple Health. Changes or deletions in Barsmith do not update those copies. Manage authorizations and exported workouts in Health.
+
 ## iPhone and Apple Watch
 
-If you use the Apple Watch app, your iPhone and Watch exchange information about the workout in progress using Apple's WatchConnectivity framework. This includes the workout name, start time and duration, the list of exercises with target and completed sets, the last weight used, the rest timer state, and your weight unit. Sets you log on the Watch (weight, reps, and the time logged) are sent to your iPhone and saved there. The Watch app does not keep its own copy of your workout history. This information is exchanged only between your paired devices. We do not receive it.
+If you use the Apple Watch app, your iPhone and Watch exchange information about the workout in progress using Apple's WatchConnectivity framework. This includes the workout name, start time and duration, the list of exercises with target and completed sets, the last weight used, the rest timer state, and your weight unit. Sets you log on the Watch (weight, reps, and the time logged) are sent to your iPhone and saved there. The Watch stores an unconfirmed set locally, including its warm-up state and identifier, so you can retry after reopening the app. The Watch app does not keep its own copy of your workout history. This information is exchanged only between your paired devices. We do not receive it.
 
 ## Notifications
 
@@ -59,7 +73,6 @@ The App's code contains none of the following:
 - No analytics, tracking, or advertising tools, and no advertising identifier
 - No crash reporting tools or other third-party SDKs
 - No location access
-- No Apple Health (HealthKit) access
 - No sale of your data
 
 ## Information Apple May Provide
